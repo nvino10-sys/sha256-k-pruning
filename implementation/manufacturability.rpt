@@ -1,0 +1,12 @@
+* Antenna
+Failed 𐄂
+Pin violations: 1279
+Net violations: 1162
+Check the report directory of OpenROAD.CheckAntennas.
+
+* LVS
+Passed ✅
+
+* DRC
+Passed ✅
+
